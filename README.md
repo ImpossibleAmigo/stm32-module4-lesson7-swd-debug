@@ -43,14 +43,14 @@
 
 - **До виклику `led_toggle_registers()` (рядок `146`):** `GPIOC->ODR = 0x0`, `ODR13 = 0x0` — світлодіод світиться.
 
-[СКРІН 1: ODR13 = 0x0]
+<img width="1943" height="732" alt="image_2026-12-22_17-28-41" src="https://github.com/user-attachments/assets/e4cba9cd-e9e0-417a-8b1f-733b7483e475" />
 
 - **Після кроку `Step Over (F6)` (рядок `149`):** `GPIOC->ODR = 0x2000` (`1 << 13`), `ODR13 = 0x1` — світлодіод вимкнувся.
 
-[СКРІН 2: ODR13 = 0x1, ODR = 0x2000]
+<img width="1887" height="759" alt="image_2026-12-22_17-37-54" src="https://github.com/user-attachments/assets/e908e294-59a4-48c8-9f8d-106d0074893e" />
 
 ### 2. Live Expressions та робота на платі
 
 Перемикання періоду кнопкою `KEY` на Black Pill із відстеженням `g_blink_period_ms`, `g_button_presses` та `g_led_is_on` у реальному часі (відео без звуку):
 
-[ВІДЕО ДЕМОНСТРАЦІЇ]
+[[ВІДЕО ДЕМОНСТРАЦІЇ]](https://github.com/user-attachments/assets/83b45efb-1c4d-4399-971b-df62f152fa3d)
